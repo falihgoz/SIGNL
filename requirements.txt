@@ -5,7 +5,7 @@ librosa==0.10.1
 einops==0.7.0
 audiomentations==0.35.0
 openai-whisper
-tqdm==4.66.2
+tqdm==4.66.3
 numpy==1.26.4
 transformers
 openai-whisper

@@ -58,7 +58,6 @@ Perform pre-training and downstream training from scratch.
 
   - Get the recently pre-trained encoder file under `./models/` (e.g., `encoder_W2VSIGNL_CFAD_ep100_bs96.ckpt`).
   - Start the downstream training:
-
   - Run command:
 
   ```bash
@@ -73,4 +72,16 @@ Perform pre-training and downstream training from scratch.
 
 # Cite this work
 
-TBD
+```bibtex
+@article{FEBRINANTO2026131056,
+author = {Falih Gozi Febrinanto and Kristen Moore and Chandra Thapa and Jiangang Ma and Vidya Saikrishna},
+title = {SIGNL: A label-efficient audio deepfake detection system via spectral-temporal graph non-contrastive learning},
+journal = {Expert Systems with Applications},
+volume = {307},
+pages = {131056},
+year = {2026},
+issn = {0957-4174},
+doi = {https://doi.org/10.1016/j.eswa.2025.131056},
+url = {https://www.sciencedirect.com/science/article/pii/S0957417425046706},
+}
+```
